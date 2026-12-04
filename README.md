@@ -1,30 +1,21 @@
-# [Your Full Name] — Developer Portfolio
 
-> B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024-28
+# DeveloperPortfolio
 
----
+## About Me
+Hello! I am Kamal, a CSE student at K.R. Mangalam University.
+This repository contains my technical learning and projects.
 
-## Repository Index
+## Repository Sections
 
-| Repository | Description | Tech Stack | Status |
-|------------|-------------|------------|--------|
-| [cse103-lab-LAB3](https://github.com/[username]/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/[username]/developer-portfolio) | This portfolio index | Markdown | Active |
+1. Linux - Linux commands and system documentation.
+2. ShellScripts - Bash scripting and automation.
+3. API - REST API interaction and JSON data.
+4. Portfolio - Resume and career roadmap.
 
----
+## Profiles
 
-## Current Skills
+- GitHub: https://github.com/kamal-1603
+- LinkedIn: www.linkedin.com/in/kamal-jangra-8508a9430
 
-Python [█████░░░░░] 50%
-Linux / Bash [████░░░░░░] 40%
-Git / GitHub [█████░░░░░] 50%
-
----
-
-## Learning Roadmap
-
-See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
-
-## Progress Tracker
-
-See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
+## Project
+DeveloperPortfolio - My academic developer portfolio.
