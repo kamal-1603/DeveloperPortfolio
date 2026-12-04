@@ -1,22 +1,22 @@
-======================================
- SYSTEM INFORMATION REPORT
- Name: Krishan Sorout
- Roll No: 2601730336
- Date: Fri Dec  4 15:23:20 UTC 2026
-======================================
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Kamal
+Roll No: 2601730315
+Date: Fri Dec  4 16:47:31 UTC 2026
 
-CPU INFORMATION:
-CPU(s):                                  4
-On-line CPU(s) list:                     0-3
+---------- CPU INFORMATION ----------
+model name	: 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz
+Number of Cores: 4
 
-MEMORY INFORMATION:
+---------- MEMORY INFORMATION ----------
 Total Memory: 3.7Gi
-Used Memory: 410Mi
+Used Memory: 387Mi
 
-TOP 3 PROCESSES BY CPU USAGE:
-USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root           1  0.0  0.4  24248 15468 ?        Ss   14:42   0:01 /sbin/init
-root         999  0.0  0.3 1792300 15288 ?       Ssl  15:13   0:00 /usr/libexec/wsl-pro-service
-root         101  0.0  0.3  34680 11992 ?        Ss   14:42   0:00 /usr/lib/systemd/systemd-udevd
+---------- TOP 3 PROCESSES BY CPU ----------
+    PID COMMAND         %CPU
+      1 systemd          0.3
+    146 networkd-dispat  0.1
+     48 systemd-journal  0.0
 
 Report generated successfully.
